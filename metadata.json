@@ -1,0 +1,7 @@
+{
+  "name": "Village Health Link",
+  "description": "An AI-powered rural healthcare assistant designed for early health risk awareness and simple medical guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
